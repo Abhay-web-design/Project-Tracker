@@ -169,7 +169,7 @@ If given more time, I would:
 
 ```bash
 # Clone the repository
-git clone <your-repo-link>
+git clone https://github.com/Abhay-web-design/Project-Tracker
 
 # Install dependencies
 npm install
@@ -199,4 +199,4 @@ This project demonstrates:
 
 ## 👤 Author
 
-Your Name
+Abhay Chauhan
