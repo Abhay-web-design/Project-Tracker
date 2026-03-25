@@ -6,7 +6,7 @@ A responsive task management application built using **React + TypeScript + Zust
 
 ## 🚀 Live Demo
 
-(👉 Add your deployed link here — Vercel / Netlify)
+https://project-tracker01.netlify.app/
 
 ---
 
