@@ -182,7 +182,8 @@ npm run dev
 
 ## 📸 Lighthouse Report
 
-(Add screenshot here if required)
+<img width="1919" height="1076" alt="Screenshot 2026-03-25 171912" src="https://github.com/user-attachments/assets/08a86e0c-10c2-4a50-9ad1-547562bf142c" />
+
 
 ---
 
